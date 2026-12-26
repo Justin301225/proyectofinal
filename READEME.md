@@ -14,3 +14,16 @@ notas rápidas
 escribir y borrar notas
 reloj
 consultar la hora local y mundial
+ investigación del sistema de hora mundial para Jikan-jasuti
+
+- Investigación de WorldTimeAPI como servicio para consultar la hora mundial.
+- Análisis de su funcionamiento y comunicación con Python.
+- Identificación de la librería requests para realizar solicitudes HTTP.
+- Investigación del proceso de instalación mediante pip.
+- Identificación de las zonas horarias de diferentes países y ciudades.
+- Análisis de los datos JSON recibidos desde la API.
+- Investigación de cómo obtener y mostrar la fecha y hora mediante Python.
+- Planificación de la conexión entre WorldTimeAPI y la interfaz gráfica desarrollada con Pygame.
+- Organización de la estructura del módulo mundial.py.
+- Análisis de los requisitos de conexión a internet y manejo de errores.
+- Planificación de la integración del reloj mundial como una de las herramientas principales de Jikan-jasuti
